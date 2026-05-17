@@ -1,0 +1,178 @@
+export type Category = "Règles" | "Histoire" | "Postes";
+
+export interface Question {
+  id: number;
+  category: Category;
+  question: string;
+  options: string[];
+  correctIndex: number;
+  explanation: string;
+}
+
+export const questions: Question[] = [
+  {
+    id: 1,
+    category: "Règles",
+    question: "Combien de points vaut un essai en rugby à XV ?",
+    options: ["3 points", "4 points", "5 points", "7 points"],
+    correctIndex: 2,
+    explanation: "Un essai vaut 5 points. La transformation qui suit peut rapporter 2 points supplémentaires.",
+  },
+  {
+    id: 2,
+    category: "Règles",
+    question: "Combien de joueurs compose une équipe de rugby à XV sur le terrain ?",
+    options: ["13 joueurs", "14 joueurs", "15 joueurs", "16 joueurs"],
+    correctIndex: 2,
+    explanation: "Une équipe de rugby à XV est composée de 15 joueurs : 8 avants et 7 arrières.",
+  },
+  {
+    id: 3,
+    category: "Règles",
+    question: "Combien de points rapporte une pénalité transformée en rugby à XV ?",
+    options: ["2 points", "3 points", "4 points", "5 points"],
+    correctIndex: 1,
+    explanation: "Une pénalité réussie (coup de pied entre les poteaux) rapporte 3 points.",
+  },
+  {
+    id: 4,
+    category: "Règles",
+    question: "Combien de points vaut un drop goal en rugby à XV ?",
+    options: ["1 point", "2 points", "3 points", "4 points"],
+    correctIndex: 2,
+    explanation: "Un drop goal (coup de pied tombé) vaut 3 points, comme une pénalité.",
+  },
+  {
+    id: 5,
+    category: "Règles",
+    question: "Qu'est-ce qu'un 'en-avant' au rugby ?",
+    options: [
+      "Un joueur qui court vers l'avant avec le ballon",
+      "Quand le ballon est envoyé ou touché vers l'en-but adverse",
+      "Un plaquage effectué devant l'adversaire",
+      "Une passe effectuée vers l'avant",
+    ],
+    correctIndex: 3,
+    explanation: "L'en-avant est une faute qui se produit quand un joueur passe ou frappe le ballon vers l'en-but adverse de ses propres mains ou bras. Cela entraîne une mêlée pour l'équipe adverse.",
+  },
+  {
+    id: 6,
+    category: "Règles",
+    question: "Combien de joueurs participent à une mêlée (scrum) de chaque côté ?",
+    options: ["6 joueurs", "7 joueurs", "8 joueurs", "9 joueurs"],
+    correctIndex: 2,
+    explanation: "8 joueurs participent à la mêlée de chaque côté : les deux piliers, le talonneur, les deux deuxièmes lignes, les deux troisièmes lignes aile et le numéro 8.",
+  },
+  {
+    id: 7,
+    category: "Règles",
+    question: "Quelle est la durée normale d'un match de rugby à XV ?",
+    options: ["60 minutes", "70 minutes", "80 minutes", "90 minutes"],
+    correctIndex: 2,
+    explanation: "Un match de rugby à XV dure 80 minutes, soit deux mi-temps de 40 minutes, avec une pause de 10 à 15 minutes.",
+  },
+  {
+    id: 8,
+    category: "Règles",
+    question: "Combien de points vaut une transformation après un essai ?",
+    options: ["1 point", "2 points", "3 points", "4 points"],
+    correctIndex: 1,
+    explanation: "La transformation réussie rapporte 2 points, portant ainsi le total d'un essai transformé à 7 points.",
+  },
+  {
+    id: 9,
+    category: "Histoire",
+    question: "En quelle année a été créée la Coupe du Monde de Rugby ?",
+    options: ["1983", "1987", "1991", "1995"],
+    correctIndex: 1,
+    explanation: "La première Coupe du Monde de Rugby a été organisée en 1987, co-organisée par la Nouvelle-Zélande et l'Australie. Les All Blacks l'ont remportée.",
+  },
+  {
+    id: 10,
+    category: "Histoire",
+    question: "Quel pays a remporté le plus de Coupes du Monde de Rugby ?",
+    options: ["Australie", "Afrique du Sud", "Angleterre", "Nouvelle-Zélande"],
+    correctIndex: 3,
+    explanation: "La Nouvelle-Zélande détient le record avec 4 titres mondiaux (1987, 2011, 2015, 2023).",
+  },
+  {
+    id: 11,
+    category: "Histoire",
+    question: "Qui a marqué le drop goal victorieux lors de la finale de la Coupe du Monde 2003 ?",
+    options: ["Martin Johnson", "Jonny Wilkinson", "Lawrence Dallaglio", "Clive Woodward"],
+    correctIndex: 1,
+    explanation: "Jonny Wilkinson a inscrit le drop goal décisif à la 100e minute de la finale contre l'Australie (20-17 après prolongation), offrant à l'Angleterre son unique titre mondial.",
+  },
+  {
+    id: 12,
+    category: "Histoire",
+    question: "Quel pays a organisé la Coupe du Monde de Rugby 2023 ?",
+    options: ["Angleterre", "Japon", "France", "Irlande"],
+    correctIndex: 2,
+    explanation: "La France a accueilli la Coupe du Monde de Rugby 2023 (8 septembre - 28 octobre). L'Afrique du Sud a remporté le tournoi pour la 4e fois.",
+  },
+  {
+    id: 13,
+    category: "Histoire",
+    question: "Dans quelle ville anglaise le rugby aurait-il été inventé selon la légende ?",
+    options: ["Oxford", "Cambridge", "Rugby", "London"],
+    correctIndex: 2,
+    explanation: "Selon la légende, en 1823, William Webb Ellis, élève du Rugby School (ville de Rugby dans le Warwickshire), aurait saisi le ballon à la main pendant un match de football, inventant ainsi le rugby.",
+  },
+  {
+    id: 14,
+    category: "Histoire",
+    question: "Comment s'appelle le trophée remis au vainqueur de la Coupe du Monde de Rugby ?",
+    options: ["Trophée Webb Ellis", "Coupe Henri Desgrange", "Trophée Jules Rimet", "Coupe Sam Maguire"],
+    correctIndex: 0,
+    explanation: "Le trophée de la Coupe du Monde de Rugby s'appelle la Coupe Webb Ellis, en hommage à William Webb Ellis, le supposé inventeur du rugby.",
+  },
+  {
+    id: 15,
+    category: "Histoire",
+    question: "Quel est le surnom de l'équipe nationale de rugby de Nouvelle-Zélande ?",
+    options: ["Les Springboks", "Les All Blacks", "Les Wallabies", "Les Lions"],
+    correctIndex: 1,
+    explanation: "L'équipe nationale de Nouvelle-Zélande est surnommée les 'All Blacks' en raison de leur tenue entièrement noire. Ils sont connus pour leur rituel du Haka avant chaque match.",
+  },
+  {
+    id: 16,
+    category: "Postes",
+    question: "Quel numéro de maillot porte le demi de mêlée en rugby à XV ?",
+    options: ["8", "9", "10", "11"],
+    correctIndex: 1,
+    explanation: "Le demi de mêlée porte le maillot numéro 9. Il fait le lien entre les avants et les arrières, et introduit le ballon dans les mêlées.",
+  },
+  {
+    id: 17,
+    category: "Postes",
+    question: "Quel numéro de maillot porte le demi d'ouverture (ou ouvreur) en rugby à XV ?",
+    options: ["9", "10", "11", "12"],
+    correctIndex: 1,
+    explanation: "Le demi d'ouverture (ouvreur) porte le numéro 10. C'est souvent le chef d'orchestre de l'attaque, responsable de la stratégie de jeu.",
+  },
+  {
+    id: 18,
+    category: "Postes",
+    question: "Quel poste est chargé de lancer le ballon en touche (line-out) ?",
+    options: ["Pilier", "Talonneur", "Deuxième ligne", "Troisième ligne"],
+    correctIndex: 1,
+    explanation: "C'est le talonneur (numéro 2) qui est responsable de lancer le ballon en touche lors des remises en jeu.",
+  },
+  {
+    id: 19,
+    category: "Postes",
+    question: "Quels numéros de maillot portent les piliers en rugby à XV ?",
+    options: ["1 et 2", "1 et 3", "2 et 4", "3 et 4"],
+    correctIndex: 1,
+    explanation: "Les piliers portent les numéros 1 (pilier gauche ou pilier tête de côté) et 3 (pilier droit ou pilier talonneur). Le numéro 2 est le talonneur.",
+  },
+  {
+    id: 20,
+    category: "Postes",
+    question: "Comment appelle-t-on les joueurs portant les numéros 4 et 5 en rugby à XV ?",
+    options: ["Piliers", "Flankers", "Deuxièmes lignes", "Troisièmes lignes"],
+    correctIndex: 2,
+    explanation: "Les joueurs portant les numéros 4 et 5 sont les deuxièmes lignes (ou 'locks'). Ils sont souvent les plus grands de l'équipe et forment le 'moteur' de la mêlée. Ils jouent un rôle clé dans les touches.",
+  },
+];
